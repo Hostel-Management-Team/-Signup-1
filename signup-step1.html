@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signup Step 1</title>
+  <link rel="stylesheet" href="signup-step1.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a2d9d6a64f.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <div class="bg-glow left"></div>
+  <div class="bg-glow right"></div>
+
+  <div class="signup-wrapper">
+    <div class="signup-card">
+
+      <!-- Stepper -->
+      <div class="stepper">
+        <div class="step active">1</div>
+        <div class="line"></div>
+        <div class="step">2</div>
+        <div class="line"></div>
+        <div class="step">3</div>
+      </div>
+
+      <p class="step-label">STEP 1 OF 3: ACCOUNT</p>
+
+      <div class="badge">Step 1 of 3</div>
+
+      <h1>Create account</h1>
+      <p class="subtitle">Choose your role and set up credentials</p>
+
+      <form id="signupForm">
+
+        <!-- Role -->
+       <div class="form-section">
+  <label class="section-label">I AM REGISTERING AS</label>
+  <div class="role-grid">
+    
+    <button type="button" class="role-card selected" data-role="Admin">
+      <img src="images\admin.png" alt="Admin Icon" class="role-icon">
+      <span>Admin</span>
+    </button>
+
+    <button type="button" class="role-card" data-role="Warden">
+      <img src="images/warden.png" alt="Warden Icon" class="role-icon">
+      <span>Warden</span>
+    </button>
+
+    <button type="button" class="role-card" data-role="Student">
+      <img src="images/student.png" alt="Student Icon" class="role-icon">
+      <span>Student</span>
+    </button>
+
+  </div>
+  <small class="error" id="roleError">Please select a role.</small>
+</div>
+
+        <!-- Email -->
+        <div class="form-section">
+          <label for="email">EMAIL ADDRESS</label>
+          <input type="email" id="email" placeholder="e.g. alex@hostel.com" />
+          <small class="error" id="emailError">Please enter a valid email address.</small>
+        </div>
+
+        <!-- Password -->
+        <div class="form-section">
+          <label for="password">PASSWORD</label>
+          <div class="password-box">
+            <input type="password" id="password" placeholder="••••••••" />
+            <button type="button" class="toggle-password" data-target="password">
+              <i class="fa-regular fa-eye"></i>
+            </button>
+          </div>
+
+          <div class="strength-bars">
+            <div class="bar" id="bar1"></div>
+            <div class="bar" id="bar2"></div>
+            <div class="bar" id="bar3"></div>
+          </div>
+
+          <small class="strength-text" id="strengthText">Password strength</small>
+          <small class="error" id="passwordError">
+            Password must be at least 8 characters and include uppercase, lowercase, number, and special character.
+          </small>
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="form-section">
+          <label for="confirmPassword">CONFIRM PASSWORD</label>
+          <div class="password-box">
+            <input type="password" id="confirmPassword" placeholder="••••••••" />
+            <button type="button" class="toggle-password" data-target="confirmPassword">
+              <i class="fa-regular fa-eye"></i>
+            </button>
+          </div>
+          <small class="error" id="confirmPasswordError">Passwords do not match.</small>
+        </div>
+
+        <!-- Terms -->
+        <div class="checkbox-row">
+          <input type="checkbox" id="terms" />
+          <label for="terms">
+            I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.
+          </label>
+        </div>
+        <small class="error" id="termsError">You must accept the terms to continue.</small>
+
+        <!-- Button -->
+        <button type="submit" class="continue-btn" id="continueBtn" disabled>
+          Continue <span>→</span>
+        </button>
+
+        <p class="signin-text">
+          Already have an account? <a href="#">Sign in</a>
+        </p>
+
+      </form>
+    </div>
+  </div>
+
+  <div class="bottom-links">
+    <span><i class="fa-regular fa-life-ring"></i> SUPPORT</span>
+    <span><i class="fa-solid fa-wand-magic-sparkles"></i> PRIVACY</span>
+    <span><i class="fa-regular fa-file-lines"></i> TERMS</span>
+  </div>
+
+  <script src="signup-step1.js"></script>
+</body>
+</html>
